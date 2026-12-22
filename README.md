@@ -1,10 +1,14 @@
-# Detecting small floating plastic targets from space: Repeated multispectral and hyperspectral observations from Plastic Litter Project 2026
+# Repeated satellite observations of small floating plastic targets with PlanetScope SuperDove, Sentinel-2, EnMAP, and PRISMA (Plastic Litter Project 2026)
 
 *Manuscript in preparation for submission.*
 
 ## Study Overview
 
-This study examines how the detectability of three small floating plastic targets deployed in the Gulf of Gera, Lesvos, Greece, varies across four satellite sensors (Sentinel-2, PlanetScope SuperDove, EnMAP, and PRISMA) and five sets of observations. The analysis compares target–water reflectance contrast, evaluates spectral similarity for target detection, and examines recurring spectral differences between targets and water.
+This study examines repeated satellite observations of three floating high-density polyethylene (HDPE) mesh targets deployed in the Gulf of Gera, Lesvos, Greece. The targets had nominal areas of 18, 45, and 90 m² and were observed in five near-coincident acquisition sets using PlanetScope SuperDove, Sentinel-2, EnMAP, and PRISMA.
+
+The analysis compares target–water reflectance differences and evaluates target detection using the Spectral Angle Mapper (SAM). For each target, the reference spectrum was derived from the other two targets in the same image, and the detection threshold was based on target-free water locations. The study also compares shortwave infrared spectral features of the targets and nearby water using EnMAP and PRISMA.
+
+The assessment concerns known artificial targets. Distinguishing plastic from other floating materials requires further comparisons and field verification.
 
 ![Drone photograph of the PLP2026 field site with three floating plastic mesh targets in the Gulf of Gera](assets/plp2026-field-site-drone.jpg)
 
