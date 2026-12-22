@@ -46,7 +46,7 @@ The SAM command must be run separately for each set before running the summary. 
 
 If you use this code in your research, please cite the associated paper. The manuscript is in preparation; the citation below will be updated when publication details are available.
 
-> textextextextextextext
+> Manuscript in preparation for submission.
 
 ## License
 
