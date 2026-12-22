@@ -46,7 +46,7 @@ The SAM command must be run separately for each set before running the summary. 
 
 If you use this code in your research, please cite the associated paper. The manuscript is in preparation; the citation below will be updated when publication details are available.
 
-> Jeong, Y., Garaba, S. P., and Topouzelis, K. *Repeated satellite observations of small floating plastic targets with PlanetScope SuperDove, Sentinel-2, EnMAP, and PRISMA (Plastic Litter Project 2026).* Manuscript in preparation.
+> textextextextextextext
 
 ## License
 
