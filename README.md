@@ -31,6 +31,22 @@ These are the project scripts used for target–water spectral comparison, leave
 
 The remaining scripts in this directory are dependencies of the SAM analysis. The scripts retain the original project-relative input and output paths and expect the original input data and folder structure. They will require adaptation for another dataset and may write results or figures under `DATA/` when run. They do not include atmospheric correction or all processing steps needed to reproduce the manuscript from original satellite products.
 
+### Install dependencies
+
+Use Python 3.11 and install the listed packages in a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment with `source .venv/bin/activate` on macOS/Linux or `.venv\Scripts\activate` on Windows, then run:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The listed versions were present in the environment used for local analysis checks, but a fresh installation from this file has not been independently tested. GIS dependencies may require additional platform-specific setup.
+
 From the project root, after arranging the inputs at the paths specified in the scripts, the entry points are:
 
 ```bash
@@ -40,7 +56,7 @@ python scripts/analysis/summarize_set1_to_set5_30m_loto_p02.py
 python scripts/analysis/calculate_swir_band_depth.py
 ```
 
-The SAM command must be run separately for each set before running the summary. The code uses Python, NumPy, pandas, Matplotlib, SciPy, rasterio, pyproj and xarray. Local checks used Python 3.11.15, NumPy 2.4.6, pandas 3.0.3, Matplotlib 3.11.0, SciPy 1.17.1, rasterio 1.4.4, pyproj 3.7.2 and xarray 2026.4.0; this is not a complete environment lockfile. Source imagery is not included; the manuscript describes the data sources. Selected derived data are planned for Zenodo, subject to permission and availability.
+The SAM command must be run separately for each set before running the summary. The numerical checks used Python 3.11.15. The requirements file lists the direct dependencies and a NetCDF backend; it is not a complete environment lockfile. Source imagery is not included; the manuscript describes the data sources. Selected derived data are planned for Zenodo, subject to permission and availability.
 
 ## Citation
 
